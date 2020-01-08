@@ -26,19 +26,19 @@ The status page give your information about the device, like the CPU load, the m
 <center>![status](http://www.parlonssecurite.com/raspadmin/intstatus.PNG)</center>
 
 ## Administrate the GPIO
-<center>![status](http://www.parlonssecurite.com/raspadmin/intgpio.PNG)</center>
+<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/gpio.png)</center>
 You can configure the pin mode (INPUT or OUTPUT), and see and set the level of the pin (HIGH or LOW) :
-<center>![status](http://www.parlonssecurite.com/raspadmin/intgpio2.PNG)</center>
+
 
 ## Manage your files
 Create, upload, download, copy or move files through your browser.
-<center>![status](http://www.parlonssecurite.com/raspadmin/filemanager.PNG)</center>
+<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/filemanager.png)</center>
 
 ## Add samba share
 You can administrate specific samba user for your share through the web interface:
-<center>![status](http://www.parlonssecurite.com/raspadmin/intuser.PNG)</center>
+<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-user.png)</center>
 And add or remove share, with permission:
-<center>![status](http://www.parlonssecurite.com/raspadmin/intshare.PNG)</center>
+<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-share.png)</center>
 
 ## Other modules
 
