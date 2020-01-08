@@ -18,9 +18,11 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 
 <a href="https://github.com/air01a/raspadmin/wiki/Write-your-own-module"><img src="http://www.parlonssecurite.com/raspadmin/dev.png"></a><br />
 </p>
+
 ## Authentication
 You can connect to the interface using your pi account:
 <center><img src=https://github.com/air01a/raspadmin-v3/raw/master/images/login.png></img></center>
+
 ## See the raspberry pi status
 The status page give your information about the device, like the CPU load, the memory usage, the frequency, the temperature, ...
 <center><img src=https://github.com/air01a/raspadmin-v3/raw/master/images/status.png></img></center>
@@ -37,7 +39,7 @@ Create, upload, download, copy or move files through your browser.
 
 ## Add samba share
 You can administrate specific samba user for your share through the web interface:
-<center><img src=https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-user.png)></img></center>
+<center><img src=https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-user.png></img></center>
 And add or remove share, with permission:
 <center><img src=https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-share.png></img></center>
 
