@@ -20,25 +20,26 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 </p>
 ## Authentication
 You can connect to the interface using your pi account:
-<center>![status](http://www.parlonssecurite.com/raspadmin/intlogin.PNG)</center>
+<center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/login.png)</center>
 ## See the raspberry pi status
 The status page give your information about the device, like the CPU load, the memory usage, the frequency, the temperature, ...
-<center>![status](http://www.parlonssecurite.com/raspadmin/intstatus.PNG)</center>
+<center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/status.png)</center>
 
 ## Administrate the GPIO
-<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/gpio.png)</center>
+<center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/gpio.png)</center>
 You can configure the pin mode (INPUT or OUTPUT), and see and set the level of the pin (HIGH or LOW) :
 
 
 ## Manage your files
 Create, upload, download, copy or move files through your browser.
-<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/filemanager.png)</center>
+<center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/filemanager.png "Web interface screenshot")</center>
+
 
 ## Add samba share
 You can administrate specific samba user for your share through the web interface:
-<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-user.png)</center>
+<center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-user.png)</center>
 And add or remove share, with permission:
-<center>![status](https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-share.png)</center>
+<center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/NAS-share.png)</center>
 
 ## Other modules
 
