@@ -20,7 +20,7 @@ See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installati
 </p>
 ## Authentication
 You can connect to the interface using your pi account:
-<center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/login.png)</center>
+<center><img src=https://github.com/air01a/raspadmin-v3/raw/master/images/login.png></img></center>
 ## See the raspberry pi status
 The status page give your information about the device, like the CPU load, the memory usage, the frequency, the temperature, ...
 <center>![Alt text](https://github.com/air01a/raspadmin-v3/raw/master/images/status.png)</center>
