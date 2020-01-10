@@ -5,20 +5,6 @@ And the best for the end, it is totally free :)
 
 See the [Installation guide](https://github.com/air01a/raspadmin/wiki/Installation)
 
-# Menu
-
-<p align="center"><a href="https://github.com/air01a/raspadmin/wiki/Installation"><img src="http://www.parlonssecurite.com/raspadmin/installation.png"></a><br />
-
-
-<a href="https://github.com/air01a/raspadmin/wiki/Module"><img src="http://www.parlonssecurite.com/raspadmin/modules.png"></a><br />
-
-
-<a href="https://github.com/air01a/raspadmin/wiki/Security"><img src="http://www.parlonssecurite.com/raspadmin/security.png"></a><br />
-
-
-<a href="https://github.com/air01a/raspadmin/wiki/Write-your-own-module"><img src="http://www.parlonssecurite.com/raspadmin/dev.png"></a><br />
-</p>
-
 ## Authentication
 You can connect to the interface using your pi account:
 <center><img src=https://github.com/air01a/raspadmin-v3/raw/master/images/login.png></img></center>
@@ -46,4 +32,4 @@ And add or remove share, with permission:
 ## Other modules
 
 The complete list of available modules is on this page :
-[Module List](https://github.com/air01a/raspadmin/wiki/Module)
+[Module List](https://github.com/air01a/raspadmin-v3/wiki/Modules)
